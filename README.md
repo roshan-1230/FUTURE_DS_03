@@ -43,4 +43,4 @@ This project analyzes marketing funnel performance to understand user drop-offs,
 
 ## 📸 Dashboard Preview
 
-(Add your image here)
+<img width="1315" height="747" alt="Dashboard" src="https://github.com/roshan-1230/FUTURE_DS_01/blob/main/dashboard.png" />
