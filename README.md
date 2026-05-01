@@ -37,9 +37,6 @@ This project analyzes marketing funnel performance to understand user drop-offs,
 * Optimize campaign strategies
 * Reduce funnel drop-offs
 
-## 📁 Dataset
-
-
 ## 📸 Dashboard Preview
 
 <img width="1315" height="747" alt="Dashboard" src="https://github.com/roshan-1230/FUTURE_DS_03/blob/main/dashboard3.png" />
